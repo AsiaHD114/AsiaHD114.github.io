@@ -292,7 +292,7 @@ set_token();
 
 ### 1. 反射型XSS（get）
 
-先输入 <script>alert(1)</script>，发现有字数上限
+先输入 `<script>alert(1)</script>`，发现有字数上限
 
 ![QQ_2026-11-25_20-30-44.png](/img/posts/pikachu/14.webp)
 
